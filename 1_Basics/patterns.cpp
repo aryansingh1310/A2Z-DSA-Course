@@ -341,6 +341,8 @@ void pattern22(int n){
 
 
 int main(){
+    vector<int> v={};
+    cout<< v.empty()<<endl;
     int n;
     int a;
     cout<< "number n: ";
